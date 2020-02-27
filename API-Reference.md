@@ -64,7 +64,7 @@
       # Request
 
       curl -X POST \
-      -F file=@{someXMLfile.xml} \
+      -F file=@{someXMLfile}.xml \
       http://localhost:5000/api/cases
 
       # Response
